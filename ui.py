@@ -7,6 +7,10 @@ import streamlit as st
 API_URL = "http://localhost:8000"
 
 st.set_page_config(page_title="DocuChat", page_icon="💬", layout="wide")
+st.markdown(
+    "<style>.stAppDeployButton, [data-testid='stAppDeployButton'] { display: none; }</style>",
+    unsafe_allow_html=True,
+)
 
 
 def _check_backend() -> bool:
