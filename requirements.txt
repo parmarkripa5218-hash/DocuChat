@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymupdf
+chromadb
+fastembed
+google-genai
+python-dotenv
+python-multipart
+streamlit
+requests
